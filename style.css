@@ -1,0 +1,113 @@
+/* Import Italian font */
+@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0d1b40, #1a2a6c); /* dark blue gradient */
+    color: #fff;
+}
+
+/* Header */
+.Header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 140px;
+    margin-bottom: 30px;
+    background: linear-gradient(135deg, #0d1b40, #1a2a6c);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.HeaderText {
+    font-family: 'Italiana', serif;
+    font-size: 50px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+/* Sudoku Heading */
+.Heading {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bolder;
+    margin-bottom: 20px;
+}
+
+/* Sudoku Grid */
+.sudoku_grid {
+    display: grid;
+    grid-template-columns: repeat(9, 60px);
+    grid-template-rows: repeat(9, 60px);
+    gap: 2px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.sudoku_grid input {
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    border: 2px solid #000;
+    border-radius: 4px;
+    background-color: #06f3db;
+    color: #000;
+}
+
+.sudoku_grid input:focus {
+    outline: none;
+    background-color: #f585c2;
+}
+
+/* Buttons */
+.Buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.Buttons button {
+    padding: 10px 30px;
+    font-size: 22px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #f381bd;
+    color: #020202;
+    box-shadow: inset 0px 1px 0px #ef0b0b;
+}
+
+.Buttons button:hover {
+    background-color: #f55;
+    color: #fff;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    background-image: url('https://images3.alphacoders.com/955/thumb-1920-95569.jpg');
+    background-size: cover;        /* full screen */
+    background-position: center;   /* center aligned */
+    background-repeat: no-repeat;  /* no repeat */
+    background-attachment: fixed;  /* smooth scroll */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
